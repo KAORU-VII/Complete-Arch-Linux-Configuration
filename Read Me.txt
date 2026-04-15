@@ -1,0 +1,29 @@
+Move all folders inside config to: /home/user/.config/
+
+Move all folders inside etc to: /etc/
+
+
+For fstab use lsblk to find UUID Codes.
+
+
+How to PROPERLY keep your system fully up to date:
+
+1. Update all apps in discover + steam, etc
+
+2. Create two snapshots with timeshift or your favorite snapshot software (I prefer to only have 2)
+
+3. Read the latest news at: www.archlinux.org to check for manual interventions before updating your main system
+
+4. Update your main system: sudo pacman -Syu
+
+Notes:
+
+9/10 just say yes (y) to everything during a main system update via sudo pacman -Syu
+
+Update EVERY Saturday (If you absolutely can't update on Saturday, update Sunday as a fallback option)
+
+If you still can't update on a Sunday, wait until next Saturday.
+
+If you still can't update for WHATEVER reason come next Saturday, just try again the following Sunday.
+
+

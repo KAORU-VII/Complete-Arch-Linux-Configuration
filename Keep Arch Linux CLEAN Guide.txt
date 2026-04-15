@@ -1,0 +1,13 @@
+0. sudo pacman -Syu pacman-contrib (Install the Recommended Tool if you don't already have it)
+
+1. sudo paccache -r (Clean the Package Cache) (Biggest Space Saver)
+
+2. pacman -Qdtq (Check for Orphan Packages) (Unused Dependencies)
+
+3. sudo pacman -Rns $(pacman -Qdtq) (Remove Orphan Packages)
+
+4. journalctl --disk-usage (Check how much space system logs are taking)
+
+5. sudo journalctl --vacuum-time=2weeks (Delete system logs) (keeps last 2 weeks—adjust as needed)
+
+6. rm -rf ~/.cache/* (Clean User Cache)
