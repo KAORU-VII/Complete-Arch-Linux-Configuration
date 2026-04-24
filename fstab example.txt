@@ -1,0 +1,5 @@
+UUID=Code /mnt/name btrfs compress=zstd 0 2 # BTRFS Config
+
+UUID=Code /mnt/name btrfs defaults,compress=zstd 0 2 # BTRFS Config Defaults
+
+UUID=Code /mnt/name ntfs-3g defaults 0 0 # NTFS Condig Defaults

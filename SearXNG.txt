@@ -1,0 +1,32 @@
+1. Use the terminal to install the mcp server:
+
+docker pull isokoliuk/mcp-searxng:latest
+
+
+2. Start the mcp server:
+
+docker run -it \
+--name mcp-searxng \
+-e SEARXNG_URL=http://host.docker.internal:8080 \
+isokoliuk/mcp-searxng:latest
+
+
+
+3. Install mcp inside LM Studio:
+
+
+{
+  "mcpServers": {
+    "searxng": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "SEARXNG_URL=http://host.docker.internal:8080",
+        "isokoliuk/mcp-searxng:latest"
+      ]
+    }
+  }
+}

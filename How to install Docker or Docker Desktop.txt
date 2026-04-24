@@ -1,0 +1,20 @@
+# If you prefer terminal use, install regular Docker.
+
+1. Install Docker: sudo pacman -S docker
+
+2. Start Docker: sudo systemctl enable --now docker.service
+
+3. Install Docker Compose: sudo pacman -S docker-compose
+
+4. Add your user to Docker group: sudo gpasswd -a "username" docker
+
+5. Install FreeRDP: sudo pacman -S freerdp
+
+6. Restart your system. DONE.
+
+
+# If you prefer the GUI, install Docker Desktop.
+
+1. Follow the guide: https://docs.docker.com/desktop/setup/install/linux/archlinux/
+
+2. Download Docker Desktop latest version.: https://docs.docker.com/desktop/release-notes/

@@ -11,3 +11,5 @@
 5. sudo journalctl --vacuum-time=2weeks (Delete system logs) (keeps last 2 weeks—adjust as needed)
 
 6. rm -rf ~/.cache/* (Clean User Cache)
+
+7. sudo pacman-key --refresh-keys # (Refreshes Keyrings)
